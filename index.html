@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ЗСУ CRM</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+ЗСУ CRM | Обзвон система
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Кандидат</h2>
+
+<input type="text" id="name" placeholder="Nick_Name">
+
+<button class="green" onclick="startInterview()">
+Почати
+</button>
+
+<div class="timer" id="timer">00:00</div>
+
+<div class="score">
+Бали: <span id="score">0</span>
+</div>
+
+<div id="questions"></div>
+
+<div class="result" id="result"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

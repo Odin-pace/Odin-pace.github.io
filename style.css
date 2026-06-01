@@ -1,0 +1,77 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#081018;
+    color:white;
+    }
+    
+    header{
+    background:#203a43;
+    padding:20px;
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+    color:#2ecc71;
+    }
+    
+    .container{
+    width:90%;
+    margin:auto;
+    margin-top:20px;
+    }
+    
+    .card{
+    background:#101b27;
+    padding:20px;
+    border-radius:15px;
+    }
+    
+    input{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    border-radius:10px;
+    border:none;
+    background:#1a2a3a;
+    color:white;
+    }
+    
+    button{
+    padding:10px 15px;
+    border:none;
+    border-radius:10px;
+    margin-top:10px;
+    cursor:pointer;
+    }
+    
+    .green{
+    background:#2ecc71;
+    color:black;
+    font-weight:bold;
+    }
+    
+    .timer{
+    font-size:40px;
+    text-align:center;
+    margin-top:15px;
+    color:#2ecc71;
+    }
+    
+    .score{
+    text-align:center;
+    font-size:25px;
+    margin-top:10px;
+    color:gold;
+    }
+    
+    .question{
+    margin-top:15px;
+    padding:15px;
+    background:#162433;
+    border-left:4px solid #2ecc71;
+    border-radius:10px;
+    }
+    
+    input[type="text"]{
+    margin-top:10px;
+    }
